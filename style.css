@@ -1,0 +1,35 @@
+body {
+  padding-top: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 300px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 10px rgba(0,0,0,1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 60%;
+  padding: 8px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+}
+
+button {
+  padding: 8px;
+  font-size: 16px;
+  background-color: greenyellow;
+  border-radius: 10px;
+  color: #fff;
+  border: none;
+}
